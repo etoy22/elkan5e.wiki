@@ -1,6 +1,6 @@
 &Reference[Magicw], - Magic Weapon \
 &Reference[Adamantine], \
-&Reference[Cold], - Cold Iron \
+&Reference[Coldw], - Cold Iron \
 &Reference[Silver], \
 &Reference[Ammunition], \
 &Reference[Finesse], \

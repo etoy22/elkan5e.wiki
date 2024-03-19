@@ -11,5 +11,5 @@
 &Reference[Reach] (10 ft.), - this says that the reach of the weapon is 10 ft \
 &Reference[Thrown], \
 &Reference[Handed], - Two-Handed Weapon \
-&Reference[Unwieldly],  \
+&Reference[Unwieldy],  \
 &Reference[Versatile] (1d8), - The brackets change depending on the damage that is done with two hands

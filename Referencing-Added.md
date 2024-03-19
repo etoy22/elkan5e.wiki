@@ -6,7 +6,7 @@
 &Reference[Finesse], \
 &Reference[Heavy], \
 &Reference[Lightw], - This is Light Weapon \
-&Reference[Loading], \ 
+&Reference[Loading], \
 &Reference[Mounted], \
 &Reference[Reach] (10 ft.), - this says that the reach of the weapon is 10 ft \
 &Reference[Thrown], \
